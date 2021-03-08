@@ -1,4 +1,4 @@
- |**4 Meses**|**Restante**
+ |4 Meses|Restante
 :-----:|:-----:|:-----:
 Salários|R$ 12.740,00|R$ 7.635,00
 Hopedagem|R$ 18,00|R$ 18,00
