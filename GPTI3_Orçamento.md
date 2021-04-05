@@ -7,7 +7,7 @@ Custo de desenvolvimento e implantação:
 |                     | Internet            | R$ 600,00    |              |
 |                     | PC                  | R$ 6.000,00  |              |
 |                     | Estação de Trabalho | R$ 3.000,00  |              |
-| Total:              |                     |              | R$ 27.726,00 |
+| Total:              |                     |              | R$ 31.146,00 |
 
 
 Custo de operação mensal:
