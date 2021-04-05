@@ -1,4 +1,4 @@
 | Tipo de Comunicação    | Público Alvo         | Método   | Frequência                                                                         | Formato         |
 |------------------------|----------------------|----------|------------------------------------------------------------------------------------|-----------------|
-| Reuniões               | Todos os Integrantes | Teams  | Uma vez a cada duas semanas, ou quando necessário após a definição da nova tarefa. | Ao vivo         |
-| Atualização de tarefas | Todos os Integrantes | Teams | Sempre que realizar uma atualização de tarefa.                                     | Texto detalhado |
+| Reuniões               | Equipe de Gestão e Desenvolvedores | Teams  | Uma vez a cada duas semanas, ou quando necessário após a definição da nova tarefa. | Ao vivo         |
+| Atualização de tarefas | Equipe de Gestão e Desenvolvedores | Teams | Sempre que realizar uma atualização de tarefa.                                     | Texto detalhado |
