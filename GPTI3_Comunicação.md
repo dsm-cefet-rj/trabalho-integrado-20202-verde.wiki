@@ -1,4 +1,4 @@
 | Tipo de Comunicação    | Público Alvo         | Método   | Frequência                                                                         | Formato         |
 |------------------------|----------------------|----------|------------------------------------------------------------------------------------|-----------------|
 | Reuniões               | Todos os Integrantes | Discord  | Uma vez a cada duas semanas, ou quando necessário após a definição da nova tarefa. | Ao vivo         |
-| Atualização de tarefas | Todos os Integrantes | Whatsapp | Sempre que realizar uma atualização de tarefa                                      | Texto detalhado |
+| Atualização de tarefas | Todos os Integrantes | Whatsapp | Sempre que realizar uma atualização de tarefa.                                     | Texto detalhado |
