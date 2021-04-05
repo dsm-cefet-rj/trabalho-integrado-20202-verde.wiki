@@ -10,5 +10,13 @@ Como nossa aplicação interage diretamente com o usuário, é possível analisa
 ### Avaliação dos usuários
 Outra medida que faz parte do nosso projeto é ter atenção ao feedback dos usuários às nossas pesquisas de aceitação e sugestão. Como nossa aplicação se trata de uma rede social, ouvir e solucionar as recomendações/reclamações do cliente significa ainda mais, e significa trazer a aprovação de outros usuários futuros.
 
+## Ferramentas de Qualidade
+Abaixo, listamos ferramentas que auxiliarão a garantia de qualidade em casos específicos.
+
+### Diagrama de Ishikawa para atrasos na entrega
 ![](https://i.imgur.com/El2Yx8k.png)
-###### Análise baseada no diagrama de Ishikawa, sobre um possível atraso na entrega de uma etapa da produção
+###### Análise baseada no diagrama de Ishikawa, sobre um possível atraso na entrega de uma etapa da produção.
+***
+### Fluxograma para detecção de erros
+![](https://i.imgur.com/4IKAhkb.jpg)
+###### Fluxograma que detalha os processos adotados após a detecção de um erro.
