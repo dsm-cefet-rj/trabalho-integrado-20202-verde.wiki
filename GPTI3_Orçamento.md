@@ -2,7 +2,7 @@ Custo de desenvolvimento e implantação:
 
 | Item                |                     |              |    Custo     |
 |---------------------|---------------------|--------------|--------------|
-| Profissional        |                     | R$ 18.126,00 | R$ 18.126,00 |
+| Profissional        |                     | R$ 21.546,00 | R$ 21.546,00 |
 | Estrutura de Trabalho |                     |              | R$ 9.600,00  |
 |                     | Internet            | R$ 600,00    |              |
 |                     | PC                  | R$ 6.000,00  |              |
