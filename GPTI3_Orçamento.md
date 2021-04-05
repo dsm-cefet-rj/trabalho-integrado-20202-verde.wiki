@@ -8,3 +8,13 @@ Custo de desenvolvimento e implantação:
 |                     | Estação de Trabalho | R$ 3.000,00  |              |
 | Total:              |                     |              | R$ 27.726,00 |
 
+Custo de operação mensal:
+
+| Hospedagem      |          | R$ 430,80    |
+|-----------------|----------|--------------|
+| Manutenção      |          | R$ 2.508,00  |
+| Suporte Têcnico |          | R$ 44.460,00 |
+|                 | Internet | R$ 1.198,80  |
+| Marketing       |          | R$ 2.000,00  |
+| Total:          |          | R$ 50.597,60 |
+| Total/Mês:      |          | R$ 4.216,47  |
