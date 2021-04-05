@@ -10,4 +10,5 @@ Como nossa aplicação interage diretamente com o usuário, é possível analisa
 ### Avaliação dos usuários
 Outra medida que faz parte do nosso projeto é ter atenção ao feedback dos usuários às nossas pesquisas de aceitação e sugestão. Como nossa aplicação se trata de uma rede social, ouvir e solucionar as recomendações/reclamações do cliente significa ainda mais, e significa trazer a aprovação de outros usuários futuros.
 
-![Análise baseada no diagrama de Ishikawa, sobre um possível atraso na entrega de uma etapa da produção](https://i.imgur.com/El2Yx8k.png)
+![](https://i.imgur.com/El2Yx8k.png)
+###### Análise baseada no diagrama de Ishikawa, sobre um possível atraso na entrega de uma etapa da produção
