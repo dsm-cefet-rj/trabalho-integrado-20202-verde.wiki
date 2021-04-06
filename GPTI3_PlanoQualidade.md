@@ -12,11 +12,3 @@ Outra medida que faz parte do nosso projeto é ter atenção ao feedback dos usu
 
 ## Ferramentas de Qualidade
 Abaixo, listamos ferramentas que auxiliarão a garantia de qualidade em casos específicos.
-
-### Diagrama de Ishikawa para atrasos na entrega
-![](https://i.imgur.com/El2Yx8k.png)
-###### Análise baseada no diagrama de Ishikawa, sobre um possível atraso na entrega de uma etapa da produção.
-***
-### Fluxograma para detecção de erros
-![](https://i.imgur.com/4IKAhkb.jpg)
-###### Fluxograma que detalha os processos adotados após a detecção de um erro.
