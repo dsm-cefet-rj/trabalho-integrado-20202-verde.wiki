@@ -9,6 +9,3 @@ Como nossa aplicação interage diretamente com o usuário, é possível analisa
 
 ### Avaliação dos usuários
 Outra medida que faz parte do nosso projeto é ter atenção ao feedback dos usuários às nossas pesquisas de aceitação e sugestão. Como nossa aplicação se trata de uma rede social, ouvir e solucionar as recomendações/reclamações do cliente significa ainda mais, e significa trazer a aprovação de outros usuários futuros.
-
-## Ferramentas de Qualidade
-Abaixo, listamos ferramentas que auxiliarão a garantia de qualidade em casos específicos.
