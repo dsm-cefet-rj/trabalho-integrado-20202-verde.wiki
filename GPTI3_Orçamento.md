@@ -1,23 +1,23 @@
 Custo de desenvolvimento e implantação:
 
-| Item                |                     |              |    Custo     |
-|---------------------|---------------------|--------------|--------------|
-| Profissional        |                     | R$ 21.546,00 | R$ 21.546,00 |
-| Estrutura de Trabalho |                     |              | R$ 9.600,00  |
-|                     | Internet            | R$ 600,00    |              |
-|                     | PC                  | R$ 6.000,00  |              |
-|                     | Estação de Trabalho | R$ 3.000,00  |              |
-| Total:              |                     |              | R$ 31.146,00 |
+| Item                  |  |             | Custo        |
+|-----------------------|--|-------------|--------------|
+| Profissional          |  | R$ 8.100,00 | R$ 8.100,00  |
+| Riscos Planejados     |  | R$ 1.520,00 | R$ 1.520,00  |
+| Riscos Não Planejados |  | R$ 2.405,00 | R$ 2.405,00  |
+|                       |  |             |              |
+|                       |  |             |              |
+| Total:                |  |             | R$ 12.025,00 |
 
 
 Custo de operação mensal:
 
-| Item            |     Custo    |
-|-----------------|--------------|
-| Hospedagem      | R$ 430,80    |
-| Manutenção      | R$ 2.508,00  |
-| Suporte Técnico | R$ 44.460,00 |
-| Internet        | R$ 1.198,80  |
-| Marketing       | R$ 2.000,00  |
-| Total:          | R$ 50.597,60 |
-| Total/Mês:      | R$ 4.216,47  |
+| Item            |  | Custo        |
+|-----------------|--|--------------|
+| Hospedagem      |  | R$ 430,80    |
+| Manutenção      |  | R$ 839,52    |
+| Suporte Têcnico |  | R$ 29.764,80 |
+|                 |  |              |
+| Marketing       |  | R$ 2.000,00  |
+| Total:          |  | R$ 33.035,12 |
+| Total/Mês:      |  | R$ 2.752,93  |
