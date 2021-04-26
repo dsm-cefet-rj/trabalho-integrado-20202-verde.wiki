@@ -33,4 +33,4 @@ Será corrigido para próxima semana (08/05)
 | Melhorias em geral                       | 3           |
 | Correções e ajustes no back-end          | 1           |
 
-## Devido o estado atual do projeto, ainda não é possível realizar testes com usuários.
+### Devido o estado atual do projeto, ainda não é possível realizar testes com usuários.
