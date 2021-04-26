@@ -17,7 +17,7 @@
 | Duração: --                                                                                                                                                                                                                                                                                                            |
 | Esforço adicional: Uma reunião adicional para alinhar as modificações com os desenvolvedores.                                                                                                                                                                                                                          |
 | Impacto na Deadline: Devido a natureza acadêmica do projeto, a deadline não pode ser alterada.                                                                                                                                                                                                                         |
-| Recomendações e alternativas: Esse change request não foi aprovado pela equipe de desenvolvimento. Ele está sendo entregue devido a demanda feita sobre equipe de gestão. Recomenda-se confirmar com a equipe de desenvolvimento durante um encontro oficial (aula) e caso isso não seja possível, encerrar o projeto. |
+| Recomendações e alternativas: Nenhuma.|
 
 
 ***
@@ -30,7 +30,7 @@
 | Descrição                                                                                                                                               |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição das mudanças: Nova entidade de postagem de Projetos                                                                                           |
-| Razão das mudanças: É um requisito que a entrega final contenha 2 entidades porém não foi percebido no planejamento inicial do projeto que só haviam 2. |
+| Razão das mudanças: É um requisito que a entrega final contenha 3 entidades porém não foi percebido no planejamento inicial do projeto que só haviam 2. |
 | Prioridade: Alta. Necessária para a entrega correta conforme requisitado.                                                                               |
 | Impacto nas entregas: Impacta as telas de portfólio, página do usuário, feed e back-end como todo.                                                      |
 
