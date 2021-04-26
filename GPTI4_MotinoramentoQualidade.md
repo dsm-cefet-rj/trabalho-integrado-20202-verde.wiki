@@ -4,14 +4,14 @@ Conforme o combinado, os desenvolvedores testaram cada feature implementada sepa
 Cada desenvolvedor realizou essa rotina de teste para a feature que desenvolveu e em seguida pelo menos 1 colega repetia os testes em sua máquina.
 Caso necessário, eles combinavam entre si quem faria os ajustes.
 
-## Resultados:
+## Erros pendentes:
 ### Houve 1 erro na entrega da autenticação.
 ##### Detalhes:
 A autenticação deveria ser efetuada nas rotas do backend. O grupo verde fez, de forma equivocada, no frontend, aplicando métodos de autenticação nos eventos.
 ##### Previsão:
 Será corrigido para próxima semana (08/05)
 
-# Medições:
+# Medições das correções:
 | Commit                                                                              | Autor          |
 |-------------------------------------------------------------------------------------|----------------|
 | Correcoes ortograficas                                                              | DiogoConde     |
