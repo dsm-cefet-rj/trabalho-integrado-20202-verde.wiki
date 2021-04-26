@@ -11,7 +11,7 @@ A autenticação deveria ser efetuada nas rotas do backend. O grupo verde fez, d
 ##### Previsão:
 Será corrigido para próxima semana (08/05)
 
-# Medições das correções:
+## Medições das correções:
 | Commit                                                                              | Autor          |
 |-------------------------------------------------------------------------------------|----------------|
 | Correcoes ortograficas                                                              | DiogoConde     |
