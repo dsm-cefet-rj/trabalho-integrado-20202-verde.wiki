@@ -31,3 +31,4 @@ Será corrigido para próxima semana (08/05)
 | Correções de funcionalidade do front-end | 5           |
 | Otimizações                              | 2           |
 | Melhorias em geral                       | 3           |
+| Correções e ajustes no back-end          | 1           |
