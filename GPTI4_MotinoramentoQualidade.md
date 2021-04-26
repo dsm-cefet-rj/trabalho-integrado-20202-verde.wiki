@@ -5,7 +5,7 @@ Cada desenvolvedor realizou essa rotina de teste para a feature que desenvolveu 
 Caso necessário, eles combinavam entre si quem faria os ajustes.
 
 ## Erros pendentes:
-### Erro na entrega da autenticação.
+### Erro na entrega da autenticação
 ##### Detalhes:
 A autenticação deveria ser efetuada nas rotas do backend. O grupo verde fez, de forma equivocada, no frontend, aplicando métodos de autenticação nos eventos.
 ##### Previsão:
