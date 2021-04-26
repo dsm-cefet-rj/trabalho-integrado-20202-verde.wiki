@@ -7,9 +7,9 @@ Caso necessário, eles combinavam entre si quem faria os ajustes.
 # Resultados:
 ## Houve 1 erro na entrega da autenticação.
 ### Detalhes:
-A autenticação deveria ser efetuada nas rotas do backend. O grupo verde fez, de forma equivocada, no frontend, aplicando métodos de autenticação nos eventos. Tal erro
+A autenticação deveria ser efetuada nas rotas do backend. O grupo verde fez, de forma equivocada, no frontend, aplicando métodos de autenticação nos eventos.
 ### Previsão:
-Será corrigido para próxima semana
+Será corrigido para próxima semana (08/05)
 
 # Medições:
 | Commit                                                                              | Autor          |
