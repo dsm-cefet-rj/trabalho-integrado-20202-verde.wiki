@@ -1,7 +1,7 @@
 # Inspeção e Testes:
 ## Estratégia seguida:
 Conforme o combinado, os desenvolvedores testaram cada feature implementada separada e em seguida o fluxo completo da aplicação.
-Cada desenvolvedor realizou essa rotina de teste para a feature que desnvolveu e em seguida pelo menos 1 colega repetia os testes em sua máquina.
+Cada desenvolvedor realizou essa rotina de teste para a feature que desenvolveu e em seguida pelo menos 1 colega repetia os testes em sua máquina.
 Caso necessário, eles combinavam entre si quem faria os ajustes.
 
 ## Resultados:
