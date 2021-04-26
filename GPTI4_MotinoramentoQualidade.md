@@ -10,6 +10,8 @@ Caso necessário, eles combinavam entre si quem faria os ajustes.
 A autenticação deveria ser efetuada nas rotas do backend. O grupo verde fez, de forma equivocada, no frontend, aplicando métodos de autenticação nos eventos.
 ##### Previsão:
 Será corrigido para próxima semana (08/05)
+##### Report:
+Detectado pelo professor e informado pelo Pedro.
 
 ## Medições das correções:
 | Commit                                                                              | Autor          |
