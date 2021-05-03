@@ -1,10 +1,8 @@
-| Riscos                     | Mitigação                                         | 
-|----------------------------|---------------------------------------------------|
-| Trancamento da Disciplina  | Checar desempenho dos alunos                      |
-|                            | (Não houve interesse em trancamento)              |
-| Imprevisto com Recursos    | Buscar material de suporte                        |
-|                            | Dar feedback ao professor                         |
-| Cronograma não realista    | Manter relação para evitar "bolas de neve"        |
-|                            | de trabalho                                       |
-| Não alcance dos requisitos | Apurar as diretrizes com o professor, para evitar |
-|                            | falsos entendimentos                              |
+| Descrição                  | Impacto Planejado | Impacto Real | Nível de Controle | Gastos                          | Ações tomadas                      | Planos adotados                                                                                                                                         |
+|----------------------------|-------------------|--------------|-------------------|---------------------------------|------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Trancamento                | 1                 | NÃO OCORREU  | 1                 | Nenhum                          | Checagem                           | Gestão checar semanalmente o desempenho dos alunos, auxiliar na divisão de taerefas e instruir eles a se comunicarem com o professor.                   |
+| Imprevistos com Recursos   | 2                 | 2            | 3                 | 5 horas, por membro, por semana | Buscar solução em projetos abertos | Gestão buscou entender ações de PSW, PSW buscou material de suporte, Time deve dar feeedback ao professor do material da aula.                          |
+| Cronograma não Realista    | 2                 | 2            | 6                 | 2 horas                         | Reuniões e Change Request          | Gestão se comunicou com a equipe para evitar mudanças recursivas, quebrou e modificar requisitos para versões menores e revisou cronograma e qualidade. |
+| Não alcance dos requisitos | 1                 | 1            | 2                 | 16 horas                        | Revisar vídeo e código             | PSW deve buscar com o professor a definição correta e mais detalhada de Done de cada entrega.                                                           |
+
+[Link para Planilha no Drive](https://docs.google.com/spreadsheets/d/1T6jtCoQt7sOwSnj4Qp_sIdbqC8oZUermdd3krc_aLME/edit?usp=sharing)
