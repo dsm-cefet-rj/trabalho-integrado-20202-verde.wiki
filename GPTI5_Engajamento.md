@@ -76,27 +76,5 @@
 |---|---------------------------|
 | 2 | Gabriel de Souza (Gestão) |
 
-
-## Desenvolvimento - Front
-| Parte Interessada | Desinformada | Resistente | Neutra | Apoiadora | Lidera |
-|-------------------|--------------|------------|--------|-----------|--------|
-| Diogo (PSW)       |              |            |        | D C       |        |
-| Eduardo (PSW)     |              |            |        |           | D C    |
-| Joaquim (PSW)     |              |            |        | D C       |        |
-
-
-## Desenvolvimento - Back
-| Parte Interessada | Desinformada | Resistente | Neutra | Apoiadora | Lidera |
-|-------------------|--------------|------------|--------|-----------|--------|
-| Diogo (PSW)       |              |            |        | D C       | D C    |
-| Eduardo (PSW)     |              |            |        | D C       | D C    |
-| Joaquim (PSW)     |              |            |        | D C       | D C    |
-
-#### Mudança de Liderança
-| 1 | Joaquim (PSW) |
-|---|---------------|
-| 2 | Eduardo (PSW) |
-| 3 | Diogo (PSW)   |
-
 ### Link para planilha:
 [Link para Planilha](https://docs.google.com/spreadsheets/d/1T6jtCoQt7sOwSnj4Qp_sIdbqC8oZUermdd3krc_aLME/edit?usp=sharing)
