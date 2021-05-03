@@ -86,4 +86,5 @@
 | 2 | Eduardo (PSW) |
 | 3 | Diogo (PSW)   |
 
-### Link para planilha: https://docs.google.com/spreadsheets/d/1T6jtCoQt7sOwSnj4Qp_sIdbqC8oZUermdd3krc_aLME/edit?usp=sharing
+### Link para planilha:
+https://docs.google.com/spreadsheets/d/1T6jtCoQt7sOwSnj4Qp_sIdbqC8oZUermdd3krc_aLME/edit?usp=sharing
