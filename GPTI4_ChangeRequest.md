@@ -1,4 +1,4 @@
-# Change Request: Templates para Projetos
+# [APROVADO] Templates para Projetos
 | Descrição                                                                                                                                                                                                                                                                             | 
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição das mudanças: Remover a funcionalidade de escolher templates para os projetos criados pelos usuários.                                                                                                                                                                       |
@@ -26,7 +26,7 @@
 
 
 
-# Change Request: Nova entidade de postagem de Projetos
+# [APROVADO] Nova entidade de postagem de Projetos
 | Descrição                                                                                                                                               |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição das mudanças: Nova entidade de postagem de Projetos                                                                                           |
@@ -45,6 +45,34 @@
 | Esforço adicional: Outra reunião para alinhar as mudanças com os desenvolvedores.                                                               |
 | Impacto na Deadline: Devido a natureza acadêmica do projeto, a deadline não pode ser alterada.                                                  |
 | Recomendações e alternativas: Considerar a possibilidade de implementar uma entidade mais simples, como a cópia de uma já existente.            |
+
+
+
+***
+
+***
+# [AGUARDANDO] 
+
+| Descrição                                                                                                                                                                                                                                                                     |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição das mudanças: No lugar dos testes periódicos com usuários, será realizado apenas um tesge geral ao final do desenvolvimento com personas acessíveis que representarão os usuários.                                                                                  |
+| Razão das mudanças: Como não é possível efetuar o teste com usuários, enquanto o projeto ainda está em desenvolvimento e esse processo levará todo o tempo da disciplina, não será possível executar testes periódicos, já que não há o que testar até o final da disciplina. |
+| Houve um erro na escrita do plano de qualidade, que gerava interpretação ambiguígua. Esses testes periódicos não faziam parte do plano original.                                                                                                                              |
+| Prioridade: Alta. O plano apresentado não se enciaxava no escopo e na deadline do projeto.                                                                                                                                                                                    |
+| Impacto nas entregas: Não impacta o projeto, apenas a equipe de gestão.                                                                                                                                                                                                       |
+
+| Impacto                                                                                                                                                                                                       |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Escopo afetado: Avaliações de qualidade realizadas pelo grupo de gestão.                                                                                                                                      |
+| Avaliação de custo: -                                                                                                                                                                                         |
+| Avaliação de risco: Baixo. O escopo do projeto não será afetado e nenhum recurso adicional será necessário. Testes internos já irão satisfazer as necessidades.                                               |
+| Avaliação de Qualidade: A qualidade será garantida internamente pelo time de PSW e o processo será acompanhado por Gestão através da documentação. Ao final do projeto, todos poderão testar o produto final. |
+| Recursos adicionais: Nenhum.                                                                                                                                                                                  |
+| Duração: --                                                                                                                                                                                                   |
+| Esforço adicional: Nenhum.                                                                                                                                                                                    |
+| Impacto na Deadline: Nenhum. Devido a natureza acadêmica do projeto, a deadline não pode ser alterada.                                                                                                        |
+| Recomendações e alternativas: Nenhuma.                                                                                                                                                                        |
+
 
 
 [Link to Change Request](https://drive.google.com/file/d/1KcYyqocP_rTSqM5ajExuXf_OCdk3cFqc/view?usp=sharing)
