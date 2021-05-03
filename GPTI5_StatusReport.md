@@ -1,1 +1,1 @@
-![Status Report do projeto](https://i.imgur.com/aek7nkb.png)
+![Status Report do projeto](https://i.imgur.com/qCAsk45.png)
