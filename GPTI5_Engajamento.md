@@ -1,5 +1,17 @@
 # Matriz de Avaliação das Partes Interessadas
 
+## Geral
+| Geral             |              |            |        |           |        |
+|-------------------|--------------|------------|--------|-----------|--------|
+| Parte Interessada | Desinformada | Resistente | Neutra | Apoiadora | Lidera |
+| Diogo (PSW)       |              |            |        | D C       |        |
+| Eduardo (PSW)     |              |            |        |           | D C    |
+| Joaquim (PSW)     |              |            |        |           | D C    |
+| Bruno (Gestão)    |              |            |        |           | D C    |
+| Gabriel (Gestão)  |              |            |        |           | D C    |
+| Isaac (Gestão)    |              |            |        |           | D C    |
+| Marcos (Gestão)   |              |            |        | D C       |        |
+
 ## Comunicação
 | Parte Interessada | Desinformada | Resistente | Neutra | Apoiadora | Lidera |
 |-------------------|--------------|------------|--------|-----------|--------|
