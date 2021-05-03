@@ -5,9 +5,9 @@
 |-------------------|--------------|------------|--------|-----------|--------|
 | Parte Interessada | Desinformada | Resistente | Neutra | Apoiadora | Lidera |
 | Diogo (PSW)       |              |            |        | D C       |        |
-| Eduardo (PSW)     |              |            |        |           | D C    |
+| Eduardo (PSW)     |              |            |        | D C       |        |
 | Joaquim (PSW)     |              |            |        |           | D C    |
-| Bruno (Gestão)    |              |            |        |           | D C    |
+| Bruno (Gestão)    |              |            |        | D C       | D C    |
 | Gabriel (Gestão)  |              |            |        |           | D C    |
 | Isaac (Gestão)    |              |            |        |           | D C    |
 | Marcos (Gestão)   |              |            |        | D C       |        |
